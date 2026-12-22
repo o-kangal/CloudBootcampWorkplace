@@ -1,0 +1,4 @@
+# The prebuilt binaries work without these install scripts.
+allowBuilds:
+  esbuild: false
+  workerd: false

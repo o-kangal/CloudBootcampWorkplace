@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mesaj kuyruğu – Bulut Sözlüğü</title>
+    <meta name="description" content="AWS, Azure ve Google Cloud'daki eşdeğer servislerin sözlüğü.">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="cover slim">
+    <div class="wrap"><a href="/">← Bulut Sözlüğü</a></div>
+</header>
+<main class="wrap detail">
+    <p class="category">Entegrasyon</p>
+    <h1>Mesaj kuyruğu <small>Queue</small></h1>
+    <p class="definition">Uygulama parçalarının birbirini beklemeden mesajla haberleşmesini sağlayan hizmet.</p>
+    <dl class="big">
+        <div><dt>AWS</dt><dd>Amazon SQS</dd></div>
+        <div><dt>Azure</dt><dd>Azure Service Bus</dd></div>
+        <div><dt>GCP</dt><dd>Pub/Sub</dd></div>
+    </dl>
+    <h2>Aradaki fark</h2>
+    <p>SQS bir kuyruktur. Pub/Sub konu ve abonelik modeliyle çalışır. Service Bus ikisini de sunar.</p>
+        <p class="json"><a href="/api/services/mesaj-kuyrugu">Bu maddeyi JSON olarak aç</a></p>
+</main>
+<footer>
+    <p>Bulut Altyapısı Tasarımı ve Yönetimi Atölyesi, Ödev 03 · Onur Kangal</p>
+    <p>API: <a href="/api/services">/api/services</a> <span id="runtime"></span></p>
+</footer>
+<script src="/js/app.js" defer></script>
+</body>
+</html>

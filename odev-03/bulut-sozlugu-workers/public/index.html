@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bulut Sözlüğü</title>
+    <meta name="description" content="AWS, Azure ve Google Cloud'daki eşdeğer servislerin sözlüğü.">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="cover">
+    <div class="wrap">
+        <p class="langs">AWS – Azure – Google Cloud</p>
+        <h1>Bulut Sözlüğü</h1>
+        <form id="search" role="search" action="/" method="get">
+            <label for="q">Servis ya da kavram ara</label>
+            <input id="q" name="q" type="search" maxlength="100" autocomplete="off" placeholder="örneğin EC2, yük, Blob">
+        </form>
+        <p id="status" role="status"></p>
+    </div>
+</header>
+<main class="wrap entries">
+            <section class="letter">
+            <h2>A</h2>
+                            <article data-slug="alan-adi-sistemi">
+                    <h3><a href="/sozluk/alan-adi-sistemi">Alan adı sistemi</a> <small>DNS</small></h3>
+                    <p>Alan adlarını IP adreslerine çeviren, yönetilen DNS hizmeti.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon Route 53</dd></div>
+                        <div><dt>Azure</dt><dd>Azure DNS</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud DNS</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>B</h2>
+                            <article data-slug="blok-depolama">
+                    <h3><a href="/sozluk/blok-depolama">Blok depolama</a> <small>Disk</small></h3>
+                    <p>Sanal sunucuya bağlanan ve sunucudan bağımsız yaşayabilen kalıcı disk.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon EBS</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Managed Disks</dd></div>
+                        <div><dt>GCP</dt><dd>Persistent Disk</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>G</h2>
+                            <article data-slug="gizli-bilgi-yonetimi">
+                    <h3><a href="/sozluk/gizli-bilgi-yonetimi">Gizli bilgi yönetimi</a> <small>Secret</small></h3>
+                    <p>Parola ve API anahtarı gibi gizli değerleri koddan ayrı, şifreli tutan hizmet.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>AWS Secrets Manager</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Key Vault</dd></div>
+                        <div><dt>GCP</dt><dd>Secret Manager</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>İ</h2>
+                            <article data-slug="icerik-dagitim-agi">
+                    <h3><a href="/sozluk/icerik-dagitim-agi">İçerik dağıtım ağı</a> <small>CDN</small></h3>
+                    <p>İçeriği kullanıcıya yakın noktalarda önbelleğe alıp daha hızlı sunan ağ.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon CloudFront</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Front Door</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud CDN</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="iliskisel-veritabani">
+                    <h3><a href="/sozluk/iliskisel-veritabani">İlişkisel veritabanı</a> <small>SQL</small></h3>
+                    <p>Kurulumu, yedeği ve yamaları sağlayıcı tarafından yönetilen SQL veritabanı.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon RDS</dd></div>
+                        <div><dt>Azure</dt><dd>Azure SQL Database</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud SQL</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="izleme">
+                    <h3><a href="/sozluk/izleme">İzleme</a> <small>Monitoring</small></h3>
+                    <p>Kaynakların ölçümlerini toplayan, grafikleyen ve alarm üreten hizmet.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon CloudWatch</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Monitor</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud Monitoring</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>K</h2>
+                            <article data-slug="kimlik-ve-erisim-yonetimi">
+                    <h3><a href="/sozluk/kimlik-ve-erisim-yonetimi">Kimlik ve erişim yönetimi</a> <small>IAM</small></h3>
+                    <p>Kimin hangi kaynakta ne yapabileceğini belirleyen sistem.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>AWS IAM</dd></div>
+                        <div><dt>Azure</dt><dd>Microsoft Entra ID ve Azure RBAC</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud IAM</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="kod-olarak-altyapi">
+                    <h3><a href="/sozluk/kod-olarak-altyapi">Kod olarak altyapı</a> <small>IaC</small></h3>
+                    <p>Bulut kaynaklarını tekrar kullanılabilir dosyalarla tanımlama yöntemi.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>AWS CloudFormation</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Bicep</dd></div>
+                        <div><dt>GCP</dt><dd>Infrastructure Manager</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="konteyner-kayit-deposu">
+                    <h3><a href="/sozluk/konteyner-kayit-deposu">Konteyner kayıt deposu</a> <small>Registry</small></h3>
+                    <p>Konteyner imajlarının saklandığı ve dağıtıldığı özel depo.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon ECR</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Container Registry</dd></div>
+                        <div><dt>GCP</dt><dd>Artifact Registry</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="kubernetes">
+                    <h3><a href="/sozluk/kubernetes">Kubernetes</a> <small>K8s</small></h3>
+                    <p>Konteynerleri çalıştıran ve ölçekleyen Kubernetes&#039;in yönetilen hali.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon EKS</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Kubernetes Service (AKS)</dd></div>
+                        <div><dt>GCP</dt><dd>Google Kubernetes Engine (GKE)</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>M</h2>
+                            <article data-slug="mesaj-kuyrugu">
+                    <h3><a href="/sozluk/mesaj-kuyrugu">Mesaj kuyruğu</a> <small>Queue</small></h3>
+                    <p>Uygulama parçalarının birbirini beklemeden mesajla haberleşmesini sağlayan hizmet.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon SQS</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Service Bus</dd></div>
+                        <div><dt>GCP</dt><dd>Pub/Sub</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>N</h2>
+                            <article data-slug="nesne-depolama">
+                    <h3><a href="/sozluk/nesne-depolama">Nesne depolama</a> <small>Object storage</small></h3>
+                    <p>Dosyaları klasör yapısı yerine nesne olarak, HTTP üzerinden saklayan depolama.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon S3</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Blob Storage</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud Storage</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="nosql-veritabani">
+                    <h3><a href="/sozluk/nosql-veritabani">NoSQL veritabanı</a> <small>NoSQL</small></h3>
+                    <p>Sabit tablo şeması istemeyen, yatayda ölçeklenen veritabanı.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon DynamoDB</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Cosmos DB</dd></div>
+                        <div><dt>GCP</dt><dd>Firestore</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>Ö</h2>
+                            <article data-slug="ozel-ag">
+                    <h3><a href="/sozluk/ozel-ag">Özel ağ</a> <small>VPC</small></h3>
+                    <p>Kaynakların içinde çalıştığı, dışarıdan yalıtılmış sanal ağ.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon VPC</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Virtual Network</dd></div>
+                        <div><dt>GCP</dt><dd>Virtual Private Cloud (VPC)</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>S</h2>
+                            <article data-slug="sanal-sunucu">
+                    <h3><a href="/sozluk/sanal-sunucu">Sanal sunucu</a> <small>VM</small></h3>
+                    <p>İşletim sistemini senin yönettiğin, buluttan kiralanan bilgisayar.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon EC2</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Virtual Machines</dd></div>
+                        <div><dt>GCP</dt><dd>Compute Engine</dd></div>
+                    </dl>
+                </article>
+                            <article data-slug="sunucusuz-fonksiyon">
+                    <h3><a href="/sozluk/sunucusuz-fonksiyon">Sunucusuz fonksiyon</a> <small>Serverless</small></h3>
+                    <p>Sunucu yönetmeden, bir olay geldiğinde çalışan kod parçası.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>AWS Lambda</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Functions</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud Run functions</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>V</h2>
+                            <article data-slug="veri-ambari">
+                    <h3><a href="/sozluk/veri-ambari">Veri ambarı</a> <small>Data warehouse</small></h3>
+                    <p>Büyük veri üzerinde analiz sorguları çalıştırmak için tasarlanmış veritabanı.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Amazon Redshift</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Synapse Analytics</dd></div>
+                        <div><dt>GCP</dt><dd>BigQuery</dd></div>
+                    </dl>
+                </article>
+                    </section>
+            <section class="letter">
+            <h2>Y</h2>
+                            <article data-slug="yuk-dengeleyici">
+                    <h3><a href="/sozluk/yuk-dengeleyici">Yük dengeleyici</a> <small>Load balancer</small></h3>
+                    <p>Gelen trafiği birden fazla sunucuya dağıtan hizmet.</p>
+                    <dl>
+                        <div><dt>AWS</dt><dd>Elastic Load Balancing</dd></div>
+                        <div><dt>Azure</dt><dd>Azure Load Balancer</dd></div>
+                        <div><dt>GCP</dt><dd>Cloud Load Balancing</dd></div>
+                    </dl>
+                </article>
+                    </section>
+    </main>
+<footer>
+    <p>Bulut Altyapısı Tasarımı ve Yönetimi Atölyesi, Ödev 03 · Onur Kangal</p>
+    <p>API: <a href="/api/services">/api/services</a> <span id="runtime"></span></p>
+</footer>
+<script src="/js/app.js" defer></script>
+</body>
+</html>

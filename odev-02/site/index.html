@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulut Atölyesi Notları</title>
+  <meta name="description" content="Bulut Altyapısı Atölyesi Ödev 02: AWS VPC, DNS ve statik web barındırma üzerine kısa notlar.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Bulut Altyapısı Atölyesi · Ödev 02</p>
+      <h1>Bulut Atölyesi Notları</h1>
+      <p class="lead">Sunucusuz bir proje nasıl yayınlanır? Bu sayfa, ödevde araştırdığım konuların kısa bir özeti ve
+        aynı zamanda ödevin canlı örneği: Cloudflare Pages üzerinde, HTTPS ile yayınlanan statik bir site.</p>
+      <div id="https-check" class="status status--pending" role="status" aria-live="polite">
+        <span class="status__dot" aria-hidden="true"></span>
+        <span class="status__text">Bağlantı kontrol ediliyor…</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc wrap" aria-label="İçindekiler">
+    <a href="#vpc">VPC ve On-Premise</a>
+    <a href="#dns">DNS'in yolculuğu</a>
+    <a href="#hosting">Statik barındırma</a>
+  </nav>
+
+  <main class="wrap">
+    <section id="vpc" class="card">
+      <h2>1. AWS VPC ve On-Premise</h2>
+      <p>VPC, bir veri merkezi ağının yazılımla tanımlanmış hâlidir. Kavramlar aynı kalır; kablolar ve kutular
+        yerini API çağrılarına ve tablolardaki satırlara bırakır.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col">Konu</th><th scope="col">On-Premise</th><th scope="col">AWS VPC</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">IP planı</th><td>Kurumun IP planı, DHCP sunucusu</td><td>VPC CIDR bloğu, AWS DHCP</td></tr>
+            <tr><th scope="row">Segment</th><td>VLAN</td><td>Subnet (tek bir AZ içinde)</td></tr>
+            <tr><th scope="row">Yönlendirme</th><td>Fiziksel router, OSPF/BGP</td><td>Route table, yönetilen sanal router</td></tr>
+            <tr><th scope="row">İnternet</th><td>ISP hattı + edge router + NAT</td><td>Internet Gateway, NAT Gateway</td></tr>
+            <tr><th scope="row">Erişim kontrolü</th><td>Firewall, router ACL'leri</td><td>Security Group + Network ACL</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="dns" class="card">
+      <h2>2. DNS'in yolculuğu</h2>
+      <p>Tarayıcıya bir adres yazdığınızda, sayfa yüklenmeden önce alan adının IP adresine çevrilmesi gerekir.
+        Adımları tek tek gezin:</p>
+      <ol class="steps" id="dns-steps">
+        <li><strong>Tarayıcı önbelleği</strong> Adres yakın zamanda ziyaret edildiyse IP burada bulunur.</li>
+        <li><strong>İşletim sistemi</strong> <code>/etc/hosts</code> ve yerel DNS önbelleği (Fedora'da <code>systemd-resolved</code>, <code>127.0.0.53</code>).</li>
+        <li><strong>Recursive resolver</strong> ISS'nin DNS sunucusu veya <code>1.1.1.1</code> gibi açık bir çözümleyici, cevabı bizim adımıza arar.</li>
+        <li><strong>Root sunucusu</strong> “Bilmiyorum ama <code>.com</code> sunucularına sor.”</li>
+        <li><strong>TLD sunucusu</strong> “Bu alan adının name server'ları şunlar.” (NS kaydı)</li>
+        <li><strong>Yetkili sunucu</strong> Route 53 veya Cloudflare gibi bir DNS servisi A kaydını döner.</li>
+        <li><strong>Önbellek</strong> Cevap, TTL süresi boyunca resolver, işletim sistemi ve tarayıcıda saklanır.</li>
+        <li><strong>Bağlantı</strong> Tarayıcı IP adresine TCP + TLS bağlantısı kurar ve sayfayı ister.</li>
+      </ol>
+      <div class="stepper" hidden>
+        <button type="button" id="dns-prev" class="btn btn--ghost">‹ Geri</button>
+        <span id="dns-counter" class="stepper__counter" aria-live="polite"></span>
+        <button type="button" id="dns-next" class="btn">İleri ›</button>
+      </div>
+    </section>
+
+    <section id="hosting" class="card">
+      <h2>3. Statik barındırma neden yeterli?</h2>
+      <p>Bu site sadece HTML, CSS ve biraz JavaScript'ten oluşuyor; sunucuda çalışan bir kod yok. Bu tür siteler,
+        sunucu kiralamadan, ücretsiz statik barındırma platformlarında yayınlanabilir.</p>
+      <ul class="features">
+        <li><strong>Global CDN</strong> Dosyalar dünyanın her yerindeki uç noktalardan, ziyaretçiye en yakın yerden sunulur.</li>
+        <li><strong>Otomatik HTTPS</strong> TLS sertifikası platform tarafından otomatik alınır ve yenilenir.</li>
+        <li><strong>Güvenlik header'ları</strong> <code>_headers</code> dosyasıyla HSTS, CSP ve benzeri koruma başlıkları eklenir.</li>
+        <li><strong>Sunucu bakımı yok</strong> İşletim sistemi güncellemesi, açık port veya yamalanacak yazılım yok.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Bulut Altyapısı Tasarımı ve Yönetimi Atölyesi · Ödev 02 · Cloudflare Pages üzerinde yayınlanmıştır.</p>
+  </footer>
+</body>
+</html>

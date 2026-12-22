@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "alan-adi-sistemi",
+    "term": "Alan adı sistemi",
+    "short": "DNS",
+    "category": "Ağ",
+    "aws": "Amazon Route 53",
+    "azure": "Azure DNS",
+    "gcp": "Cloud DNS",
+    "definition": "Alan adlarını IP adreslerine çeviren, yönetilen DNS hizmeti.",
+    "difference": "Route 53 alan adı kaydı da yapar. Azure DNS ve Cloud DNS, var olan alan adlarının kayıtlarını barındırmaya odaklanır."
+  },
+  {
+    "slug": "blok-depolama",
+    "term": "Blok depolama",
+    "short": "Disk",
+    "category": "Depolama",
+    "aws": "Amazon EBS",
+    "azure": "Azure Managed Disks",
+    "gcp": "Persistent Disk",
+    "definition": "Sanal sunucuya bağlanan ve sunucudan bağımsız yaşayabilen kalıcı disk.",
+    "difference": "Bir EBS birimi tek bir kullanılabilirlik alanında durur. Azure ve Google Cloud, bölge içinde birden fazla alana kopyalanan disk seçenekleri de sunar."
+  },
+  {
+    "slug": "gizli-bilgi-yonetimi",
+    "term": "Gizli bilgi yönetimi",
+    "short": "Secret",
+    "category": "Güvenlik",
+    "aws": "AWS Secrets Manager",
+    "azure": "Azure Key Vault",
+    "gcp": "Secret Manager",
+    "definition": "Parola ve API anahtarı gibi gizli değerleri koddan ayrı, şifreli tutan hizmet.",
+    "difference": "Key Vault gizli değerlerin yanında şifreleme anahtarlarını ve sertifikaları da tutar. AWS ve Google Cloud'da bunlar ayrı hizmetlerdir."
+  },
+  {
+    "slug": "icerik-dagitim-agi",
+    "term": "İçerik dağıtım ağı",
+    "short": "CDN",
+    "category": "Ağ",
+    "aws": "Amazon CloudFront",
+    "azure": "Azure Front Door",
+    "gcp": "Cloud CDN",
+    "definition": "İçeriği kullanıcıya yakın noktalarda önbelleğe alıp daha hızlı sunan ağ.",
+    "difference": "Cloud CDN, Cloud Load Balancing üzerinde açılan bir özelliktir. CloudFront ve Front Door kendi başına kurulan hizmetlerdir."
+  },
+  {
+    "slug": "iliskisel-veritabani",
+    "term": "İlişkisel veritabanı",
+    "short": "SQL",
+    "category": "Veri",
+    "aws": "Amazon RDS",
+    "azure": "Azure SQL Database",
+    "gcp": "Cloud SQL",
+    "definition": "Kurulumu, yedeği ve yamaları sağlayıcı tarafından yönetilen SQL veritabanı.",
+    "difference": "RDS ve Cloud SQL birden fazla veritabanı motorunu destekler. Azure SQL Database, SQL Server tabanlıdır; PostgreSQL ve MySQL için ayrı Azure hizmetleri vardır."
+  },
+  {
+    "slug": "izleme",
+    "term": "İzleme",
+    "short": "Monitoring",
+    "category": "Yönetim",
+    "aws": "Amazon CloudWatch",
+    "azure": "Azure Monitor",
+    "gcp": "Cloud Monitoring",
+    "definition": "Kaynakların ölçümlerini toplayan, grafikleyen ve alarm üreten hizmet.",
+    "difference": "CloudWatch ve Azure Monitor logları da kapsar. Google Cloud'da loglar için ayrı bir hizmet olan Cloud Logging kullanılır."
+  },
+  {
+    "slug": "kimlik-ve-erisim-yonetimi",
+    "term": "Kimlik ve erişim yönetimi",
+    "short": "IAM",
+    "category": "Güvenlik",
+    "aws": "AWS IAM",
+    "azure": "Microsoft Entra ID ve Azure RBAC",
+    "gcp": "Cloud IAM",
+    "definition": "Kimin hangi kaynakta ne yapabileceğini belirleyen sistem.",
+    "difference": "Azure kimliği (Entra ID) ve yetkiyi (RBAC) iki ayrı parçada ele alır. Google Cloud'da roller proje ve klasör hiyerarşisinden miras alınır."
+  },
+  {
+    "slug": "kod-olarak-altyapi",
+    "term": "Kod olarak altyapı",
+    "short": "IaC",
+    "category": "Yönetim",
+    "aws": "AWS CloudFormation",
+    "azure": "Azure Bicep",
+    "gcp": "Infrastructure Manager",
+    "definition": "Bulut kaynaklarını tekrar kullanılabilir dosyalarla tanımlama yöntemi.",
+    "difference": "CloudFormation ve Bicep sağlayıcının kendi şablon dilini kullanır. Infrastructure Manager ise Terraform yapılandırmalarını çalıştırır."
+  },
+  {
+    "slug": "konteyner-kayit-deposu",
+    "term": "Konteyner kayıt deposu",
+    "short": "Registry",
+    "category": "Konteyner",
+    "aws": "Amazon ECR",
+    "azure": "Azure Container Registry",
+    "gcp": "Artifact Registry",
+    "definition": "Konteyner imajlarının saklandığı ve dağıtıldığı özel depo.",
+    "difference": "Artifact Registry, imajların yanında npm ve Maven gibi dil paketlerini de tutar. AWS'de dil paketleri için CodeArtifact kullanılır."
+  },
+  {
+    "slug": "kubernetes",
+    "term": "Kubernetes",
+    "short": "K8s",
+    "category": "Konteyner",
+    "aws": "Amazon EKS",
+    "azure": "Azure Kubernetes Service (AKS)",
+    "gcp": "Google Kubernetes Engine (GKE)",
+    "definition": "Konteynerleri çalıştıran ve ölçekleyen Kubernetes'in yönetilen hali.",
+    "difference": "Kubernetes'in kendisi üçünde de aynıdır; fark kontrol düzleminin ücretinde, düğüm yönetiminde ve diğer hizmetlerle entegrasyondadır."
+  },
+  {
+    "slug": "mesaj-kuyrugu",
+    "term": "Mesaj kuyruğu",
+    "short": "Queue",
+    "category": "Entegrasyon",
+    "aws": "Amazon SQS",
+    "azure": "Azure Service Bus",
+    "gcp": "Pub/Sub",
+    "definition": "Uygulama parçalarının birbirini beklemeden mesajla haberleşmesini sağlayan hizmet.",
+    "difference": "SQS bir kuyruktur. Pub/Sub konu ve abonelik modeliyle çalışır. Service Bus ikisini de sunar."
+  },
+  {
+    "slug": "nesne-depolama",
+    "term": "Nesne depolama",
+    "short": "Object storage",
+    "category": "Depolama",
+    "aws": "Amazon S3",
+    "azure": "Azure Blob Storage",
+    "gcp": "Cloud Storage",
+    "definition": "Dosyaları klasör yapısı yerine nesne olarak, HTTP üzerinden saklayan depolama.",
+    "difference": "AWS ve Google Cloud'da nesneler bucket içinde durur. Azure'da önce bir depolama hesabı, onun içinde container oluşturulur."
+  },
+  {
+    "slug": "nosql-veritabani",
+    "term": "NoSQL veritabanı",
+    "short": "NoSQL",
+    "category": "Veri",
+    "aws": "Amazon DynamoDB",
+    "azure": "Azure Cosmos DB",
+    "gcp": "Firestore",
+    "definition": "Sabit tablo şeması istemeyen, yatayda ölçeklenen veritabanı.",
+    "difference": "DynamoDB anahtar-değer ve belge modelini kullanır. Firestore belge tabanlıdır. Cosmos DB birden fazla API ve veri modelini destekler."
+  },
+  {
+    "slug": "ozel-ag",
+    "term": "Özel ağ",
+    "short": "VPC",
+    "category": "Ağ",
+    "aws": "Amazon VPC",
+    "azure": "Azure Virtual Network",
+    "gcp": "Virtual Private Cloud (VPC)",
+    "definition": "Kaynakların içinde çalıştığı, dışarıdan yalıtılmış sanal ağ.",
+    "difference": "Google Cloud'da VPC küreseldir, alt ağlar bölgeseldir. AWS'de VPC bölgeseldir ve her alt ağ tek bir kullanılabilirlik alanındadır."
+  },
+  {
+    "slug": "sanal-sunucu",
+    "term": "Sanal sunucu",
+    "short": "VM",
+    "category": "Hesaplama",
+    "aws": "Amazon EC2",
+    "azure": "Azure Virtual Machines",
+    "gcp": "Compute Engine",
+    "definition": "İşletim sistemini senin yönettiğin, buluttan kiralanan bilgisayar.",
+    "difference": "Üçünde de hazır makine tipleri vardır. Compute Engine bazı serilerde işlemci ve bellek miktarını ayrı ayrı seçmene de izin verir."
+  },
+  {
+    "slug": "sunucusuz-fonksiyon",
+    "term": "Sunucusuz fonksiyon",
+    "short": "Serverless",
+    "category": "Hesaplama",
+    "aws": "AWS Lambda",
+    "azure": "Azure Functions",
+    "gcp": "Cloud Run functions",
+    "definition": "Sunucu yönetmeden, bir olay geldiğinde çalışan kod parçası.",
+    "difference": "Lambda'da bir çağrı en fazla 15 dakika sürebilir. Cloud Run functions, konteyner çalıştıran Cloud Run altyapısının üzerindedir."
+  },
+  {
+    "slug": "veri-ambari",
+    "term": "Veri ambarı",
+    "short": "Data warehouse",
+    "category": "Veri",
+    "aws": "Amazon Redshift",
+    "azure": "Azure Synapse Analytics",
+    "gcp": "BigQuery",
+    "definition": "Büyük veri üzerinde analiz sorguları çalıştırmak için tasarlanmış veritabanı.",
+    "difference": "BigQuery baştan sunucusuz tasarlanmıştır. Redshift ve Synapse hem ayrılmış kapasiteyle hem sunucusuz kullanılabilir."
+  },
+  {
+    "slug": "yuk-dengeleyici",
+    "term": "Yük dengeleyici",
+    "short": "Load balancer",
+    "category": "Ağ",
+    "aws": "Elastic Load Balancing",
+    "azure": "Azure Load Balancer",
+    "gcp": "Cloud Load Balancing",
+    "definition": "Gelen trafiği birden fazla sunucuya dağıtan hizmet.",
+    "difference": "Azure Load Balancer 4. katmanda çalışır, HTTP yönlendirmesi için Application Gateway kullanılır. Diğer ikisi her iki katman için seçenekleri tek ürün ailesinde sunar."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "bulut-sozlugu-workers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export": "bash scripts/export-from-laravel.sh ../bulut-sozlugu",
+    "dev": "wrangler dev",
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2",
+    "wrangler": "4.175.0"
+  }
+}
