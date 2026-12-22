@@ -1,0 +1,35 @@
+/* A pocket bilingual dictionary: yellow cover, white pages, letter tabs. */
+:root { --cover: #ffd21f; --ink: #14213d; --rule: #c9ced8; --soft: #56607a; color-scheme: light; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 1rem/1.55 system-ui, sans-serif; color: var(--ink); background: #fff; }
+a { color: inherit; text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+.wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+.cover { background: var(--cover); border-bottom: 10px solid var(--ink); padding: 3rem 0 2.25rem; }
+.cover h1 { font: 700 clamp(2.6rem, 8vw, 5rem)/1 Georgia, "Liberation Serif", serif; margin: .3rem 0 1.75rem; }
+.langs { font-weight: 600; }
+.slim { padding: 1rem 0; font-weight: 600; }
+label { display: block; font-weight: 600; margin-bottom: .35rem; }
+input { width: min(32rem, 100%); font: inherit; font-size: 1.15rem; padding: .7rem .85rem; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: 0; }
+#status { min-height: 1.55em; margin-top: .6rem; }
+.entries { columns: 2; column-gap: 3.5rem; column-rule: 1px solid var(--rule); padding: 2.5rem 0; }
+.letter > h2 { display: inline-block; background: var(--ink); color: var(--cover); font: 700 1.25rem/1 Georgia, "Liberation Serif", serif; padding: .45rem .8rem; margin-bottom: .9rem; }
+.letter { break-inside: avoid; }
+article { padding-bottom: 1.6rem; }
+h3 { font: 700 1.3rem/1.25 Georgia, "Liberation Serif", serif; }
+small { font: italic 400 .8em Georgia, "Liberation Serif", serif; color: var(--soft); }
+dl { margin-top: .5rem; }
+dl div { display: grid; grid-template-columns: 4rem 1fr; }
+dt { color: var(--soft); }
+dd { font-weight: 600; }
+[hidden] { display: none !important; }
+.detail { max-width: 44rem; padding: 2.5rem 0; }
+.detail h1 { font: 700 clamp(2rem, 6vw, 3.2rem)/1.1 Georgia, "Liberation Serif", serif; margin: .2rem 0 .9rem; }
+.detail h2 { font: 700 1.35rem/1.2 Georgia, "Liberation Serif", serif; margin: 2rem 0 .4rem; }
+.category { color: var(--soft); }
+.definition { font-size: 1.2rem; }
+.big { margin-top: 1.75rem; border-top: 2px solid var(--ink); }
+.big div { grid-template-columns: 6rem 1fr; padding: .8rem 0; border-bottom: 1px solid var(--rule); font-size: 1.15rem; }
+.json { margin-top: 2rem; }
+footer { border-top: 1px solid var(--rule); padding: 1.25rem; text-align: center; color: var(--soft); font-size: .9rem; }
+@media (max-width: 46rem) { .entries { columns: 1; } .cover { padding-top: 2rem; } }
